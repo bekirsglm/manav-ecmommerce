@@ -1,37 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🥬 MANAV E-Commerce
 
-## Getting Started
+MANAV, gerçek dünya senaryolarına uygun olarak geliştirilmiş full-stack bir e-ticaret web uygulamasıdır.
+Proje; ürün yönetimi, sepet işlemleri, stok kontrolü, ödeme süreci ve sipariş geçmişi gibi bir e-ticaret sitesinde bulunması gereken tüm temel akışları kapsar.
 
-First, run the development server:
+## 🚀 Proje Özeti
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Bu proje, gerçek bir e-ticaret sisteminin frontend ve backend mantığını birlikte ele almak amacıyla geliştirilmiştir.
+Modern web teknolojileri kullanılarak, ölçeklenebilir, bakımı kolay ve kullanıcı odaklı bir yapı hedeflenmiştir.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛒 Özellikler
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Ürün listeleme ve ürün detay sayfaları
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Sepete ürün ekleme / çıkarma / silme
 
-## Learn More
+Ürün adedi artırma – azaltma
 
-To learn more about Next.js, take a look at the following resources:
+Stok durumuna göre alışveriş kontrolü
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Dinamik sepet ve toplam tutar hesaplamaları
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Ödeme süreci ve sipariş oluşturma
 
-## Deploy on Vercel
+Siparişlerim sayfasında geçmiş sipariş kayıtları
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Responsive ve mobil uyumlu tasarım
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# manav-ecmommerce
+## 🛠️ Kullanılan Teknolojiler
+Frontend
+
+Next.js (App Router)
+
+TypeScript
+
+TailwindCSS
+
+Component-based mimari
+
+## Backend
+
+REST API
+
+Product / Cart / Order servisleri
+
+Stok ve sipariş yönetimi
+
+Environment configuration (.env)
+
+## 🧠 Teknik Detaylar
+
+App Router ile modern routing ve layout yönetimi
+
+Service layer yaklaşımı ile iş mantığının UI’dan ayrıştırılması
+
+Type-safe veri modelleri ile güvenli veri akışı
+
+State temelli sepet ve sipariş yönetimi
+
+Tekrar kullanılabilir ve izole bileşen yapısı
+
+Clean code ve ölçeklenebilir proje mimarisi
+
+## 📁 Proje Yapısı (Özet)
+src/
+├── components/     # Tekrar kullanılabilir UI bileşenleri
+├── pages/          # Sayfa yapıları (Home, Product, Cart, Orders, vb.)
+├── services/       # Product, Cart ve Order servisleri
+├── types/          # TypeScript type tanımları
+├── styles/         # Global ve özel stiller
+├── app/            # Next.js App Router yapısı
+└── utils/          # Yardımcı fonksiyonlar
+
+## ▶️ Kurulum & Çalıştırma
+
+Projeyi lokal ortamda çalıştırmak için:
+git clone https://github.com/bekirsglm/manav-ecmommerce
+cd manav-ecmommerce
+npm install
+npm run dev 
+
+### Ardından tarayıcıda aç:
+http://localhost:3000
+
+
+# EKRAN GÖRÜNTÜSÜ
+![EkranKayd2026-01-16162602-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/ee24b5df-e207-4466-906f-3d4b201ce152)
+
+
+
